@@ -4,7 +4,7 @@ A Common Lisp interface to OpenSSL / LibreSSL.
 
 |---------+----------------------------------------------------|
 | source  | git:https://github.com/cl-plus-ssl/cl-plus-ssl.git |
-| commit  | e3363a9                                            |
+| commit  | 1830a51                                            |
 | systems | cl+ssl                                             |
 |---------+----------------------------------------------------|
   
